@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Ambiente / segredos
+.env
+.env.local
+
+# Dados em runtime (sessão Moodle, banco, mídias geradas)
+data/storage_state.json
+data/*.db
+data/*.db-journal
+data/podcasts/
+data/cache/
+
+# Ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# SO / editores
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sinapse"
+version = "0.1.0"
+description = "SINAPSE — agente de estudos contextualizado: extrai o material da disciplina no Moodle e gera resumos, flashcards, P&R, conteúdos e podcasts com IA (Gemini ou modelos locais via Ollama)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Enzo Lai" },
+    { name = "Guilherme Weis" },
+    { name = "João Gabriel" },
+    { name = "Rafael Jaeger" },
+]
+keywords = ["moodle", "gemini", "ollama", "telegram", "study", "tutor", "notebooklm"]
+
+dependencies = [
+    "pydantic>=2.7,<3",
+    "pydantic-settings>=2.4,<3",
+    "python-dotenv>=1.0",
+    "loguru>=0.7",
+    "playwright>=1.49,<2",
+    "beautifulsoup4>=4.12",
+    "lxml>=5",
+    "pypdf>=5,<6",
+    "python-docx>=1.1,<2",
+    "python-pptx>=1,<2",
+    "python-telegram-bot[ext]>=21,<23",
+    "APScheduler>=3.10,<4",
+    "aiosqlite>=0.20",
+    "google-genai>=1.0,<2",
+    "httpx>=0.27,<1",
+]
+
+[project.optional-dependencies]
+local-tts = ["pyttsx3>=2.90"]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+sinapse = "sinapse.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["sinapse*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

@@ -1,0 +1,25 @@
+"""Modelos de domínio do SINAPSE."""
+
+from .models import (  # noqa: F401
+    Artefato,
+    Conteudo,
+    Curso,
+    FalaPodcast,
+    Flashcard,
+    Flashcards,
+    Fonte,
+    Material,
+    NotificacaoEnviada,
+    Podcast,
+    ParQA,
+    QA,
+    Resumo,
+    RoteiroPodcast,
+    SecaoConteudo,
+    StatusTarefa,
+    Tarefa,
+    TipoArquivo,
+    TipoArtefato,
+    TipoNotif,
+    TipoTarefa,
+)
